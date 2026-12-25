@@ -104,7 +104,7 @@
 	</jpcoar:fundingReference>
 	<jpcoar:file>
         <!-- 外部ストレージで公開している場合はコンテンツ本体ファイルのURIを記入する / Input the file URI if the file is published on external storage. -->
-		<jpcoar:URI objectType="dataset" label="sampleFile.tar">https://example.org/externalStrage/12345/sampleFile.tar</jpcoar:URI>
+		<jpcoar:URI objectType="dataset" label="sampleFile.tar">https://example.org/externalStorage/12345/sampleFile.tar</jpcoar:URI>
 		<jpcoar:extent>1GB</jpcoar:extent>
 		<datacite:date dateType="Issued">2020-06-01</datacite:date>
 		<!-- バージョン / Version -->
